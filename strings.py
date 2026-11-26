@@ -1,0 +1,17 @@
+text=input("enter the string: ")
+old=input("enter the charecter to replace: ")
+new=input("enter the charecter to add: ")
+result=text.replace(old,new)
+print(result)
+print("reversed string: ",text[::-1])
+if text==text[::-1]:
+    print("pallinfrome")
+else:
+    print("Not pallindrome")
+text=input("enter a string: ")
+ch=input("enter the charecter to check:" )
+print("charecter count: ",text.count(ch))
+text=input("enter the sentence: ")
+word=input("enter the word: ")
+words=word.split()
+print("word frequency: ",words.count(word))
