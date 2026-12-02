@@ -1,0 +1,75 @@
+body{
+    text-align:center;
+    margin:10px;
+    padding:10px;
+    background:lightblue;
+}
+
+
+img{
+    height:20px;
+    width:100px;
+}
+
+#image1{
+    height:300px;
+    width:300px;
+    padding:20px;
+}
+
+#services{
+    padding:20px;
+    margin:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+#one{
+    background:grey;
+    color:white;
+}
+
+#two{
+    background:grey;
+    color:white;
+}
+
+#three{
+    background:grey;
+    color:white;
+}
+
+#four{
+    background:grey;
+    color:white;
+}
+
+#last{
+    background:navy;
+    color:white;
+}
+
+#top{
+    background:bisque;
+    color:black;
+    font-family:arial;
+}
+
+#top-one{
+    justify-content:space-between;
+    display:flex;
+}
+
+#top-two{
+    display:flex;
+    justify-content:space-between;
+}
+
+@media{768px;
+grid-template-column:(1fr);
+}
+
+#mukal{
+    display:flex;
+    justify-content:space-between;
+}
